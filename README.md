@@ -13,7 +13,6 @@ This repository contains the source files, outbreak-specific CSV datasets, optio
 ## Documentation
 
 - [Developer documentation](docs/developer-documentation.md)
-- [Update guide](update-guide.qmd)
 
 ## Basic Workflow
 
