@@ -83,7 +83,7 @@ references = rawReferences.map(row =>
 Explore the interactive dashboard below to visualize the distribution and characteristics of the evidence surveillance literature.
 
 <iframe
-  src="https://datastudio.google.com/embed/reporting/44cd8538-a52a-4b4d-b2c7-fe21b1d41058/page/5JGCG"
+  src="https://datastudio.google.com/embed/reporting/44cd8538-a52a-4b4d-b2c7-fe21b1d41058/page/5JGCG" 
   width="100%"
   height="1500"
   style="border:0; display:block;"
